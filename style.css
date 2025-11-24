@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(Skjermbilde\ 2025-11-24\ 130523.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    display: block;
+}
+
+
+/* Wrapper */
+.wrapper{
+    width: 420px;
+    background-color: rgba(0, 0, 0, 0.55); /* litt mørk, litt transparent */
+    color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    margin: 120px auto 80px;
+}
+
+
+/* Title */
+.wrapper h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Input box */
+.wrapper .input-box{
+    width: 100%;
+    height: 50px;
+    background: #2c2c2c95;
+    margin: 30px 0;
+    border-radius: 40px;
+    padding: 2px;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none; 
+    border: 2px solid #fff;
+    border-radius: 40px;
+    padding-left: 15px;
+    color: #fff;
+}
+
+.input-box input::placeholder{
+    color: #fff;
+}
+
+/* Buttons */
+.btn{
+    width: 100%;
+    padding: 14px;
+    background: #dc1b1b;
+    color: #e6e5e5;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn.gray{
+    background: #404040;
+    color: #fff;
+}
+
+.or{
+    text-align: center;
+    margin: 15px 0;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+/* Remember + Forgot */
+.remember-forgot{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.link{
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Extra text */
+.small{
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.small .link{
+    text-decoration: underline;
+}
+
+.tiny{
+    margin-top: 25px;
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.footer {
+    width: 100%;
+    background: rgb(19, 19, 19);
+    color: #808080;
+    padding: 50px 15%;
+    margin-top: 80px;
+    font-size: 14px;
+}
+
+.footer-title a {
+    color: #808080;
+    text-decoration: underline;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+    margin-bottom: 100px;
+}
+
+.footer-links a {
+    color: #808080;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-lang select {
+    background: #000;
+    border: 1px solid #808080;
+    color: #808080;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
